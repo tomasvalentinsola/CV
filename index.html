@@ -44,6 +44,7 @@ button,select,input{font:inherit;font-size:16px}
 .sbx .blk{margin-top:26px}
 .sbx .chips span{background:var(--bg)}
 .sbx p{font-size:15px}
+.ref{margin-top:34px}.ref p{margin:10px 0 0}
 .cur2{margin:8px 0 0;padding-left:18px}.cur2 li{margin:5px 0}.cur2 li::marker{color:var(--pet)}
 .cur{margin:10px 0 0;padding-left:18px;font-size:15px}.cur li{margin:5px 0}.cur li::marker{color:var(--pet)}.csub{margin:4px 0 0;padding-left:16px;list-style:"– ";font-size:14px}.csub li{margin:3px 0}
 .main{padding:48px max(4vw,24px) 56px;display:flex;flex-direction:column;gap:22px}
@@ -53,11 +54,7 @@ button,select,input{font:inherit;font-size:16px}
 .mot{background:var(--band2);border-radius:14px;padding:20px 22px}
 .mot h3{color:var(--pet);margin-bottom:6px}
 .sec{margin-top:18px}
-@media(max-width:760px){.page{grid-template-columns:36% 64%}.side{padding:20px 10px 28px 12px;gap:14px}.ph{width:min(100%,110px);height:auto;aspect-ratio:1;border-width:3px}
-.ct{font-size:11.5px;gap:8px}.ct li{gap:6px;align-items:flex-start}.ct svg{width:14px;height:14px;margin-top:1px}.ct li{overflow-wrap:anywhere}
-.sbx h2{font-size:16px}.sbx .blk{margin-top:16px}.sbx p,.cur{font-size:12px}.cur{padding-left:14px}.sbx .chips{gap:5px}.sbx .chips span{font-size:11.5px;padding:4px 8px;border-radius:6px}
-.main{padding:22px 12px 36px 14px;gap:14px;font-size:14px}.main h1{font-size:26px}.role{font-size:14px}.mot{padding:12px 13px}h2{font-size:22px}
-.dt{font-size:14px}.st{padding-left:28px}.more{font-size:14px;padding:10px 12px;min-height:48px}.det{padding:14px 12px}.job{padding-left:10px}}
+@media(max-width:760px){.page{grid-template-columns:1fr}.side{padding:28px 22px 30px}.main{padding:30px 18px 44px}.main h1{font-size:34px}}
 </style>
 <style>
 .tr{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:40px}
@@ -99,8 +96,6 @@ footer{border-top:1px solid var(--line);font-size:13px;color:var(--mut)}
     <div class="sbx">
    <h2>Herramientas relevantes</h2>
    <div class="chips"><span>IA aplicada (Claude, Claude Code)</span><span>Diseño y mejora de procesos</span><span>Costeo por órdenes</span></div>
-   <div class="blk"><h2>Idiomas</h2>
-    <p style="margin:10px 0 0"><b>Portugués:</b> intermedio, con un intercambio de 6 meses en Brasil.<br><b>Inglés:</b> intermedio, tres niveles cursados en la UNLPam.</p></div>
    <div class="blk" hidden><h2>Sobre estas demos</h2>
     <p style="margin:10px 0 0" class="mut">Las herramientas de abajo las armé con IA como herramienta de desarrollo, igual que los sistemas que uso en el taller. Los datos son inventados. Con los horarios, la flota y los registros reales de una empresa, el mismo enfoque sirve para ruteo, control documental y seguimiento de consumo.</p></div>
     </div>
@@ -120,15 +115,20 @@ footer{border-top:1px solid var(--line);font-size:13px;color:var(--mut)}
     <h2>Educación</h2>
     <div class="job">
      <h3>Ingeniería Industrial</h3>
-     <div class="when">Universidad Nacional de La Pampa · 2012 – 2023</div>
+     <div class="when">Universidad Nacional de La Pampa · General Pico</div>
      <ul>
-      <li>Proyecto final: diseño de un sistema de cálculo y control de costos por órdenes de trabajo para Metalúrgica Velasco.</li>
-      <li>Un semestre de intercambio en la Universidade Federal do Rio Grande do Sul (Porto Alegre, Brasil).</li>
+      <li>Cursado de materias: 2012-2018.</li>
+      <li>Semestre de intercambio en la Universidade Federal do Rio Grande do Sul (Porto Alegre, Brasil).</li>
+      <li>Proyecto final: diseño de un sistema de cálculo y control de costos por órdenes de trabajo para Metalúrgica Velasco (entrega formal en 2023).</li>
      </ul>
     </div>
        <div class="job">
      <h3>Cursos</h3>
      <ul class="cur2"><li>Microsoft Excel, 32 h (EXO Training Center, CABA)</li><li>Gestión de Costos y Precios aplicados a la industria PYME (CAME)</li><li>Gestión Financiera de la empresa PYME (CAME)</li><li>Investigación de mercado y del consumidor para PYMES (CAME)</li><li>Cómo armar un plan de negocios (CAME)</li><li>Tablero de Comando y Control de Gestión (CAME)</li></ul>
+    </div>
+       <div class="job">
+     <h3>Idiomas</h3>
+     <ul class="cur2"><li><b>Portugués:</b> intermedio, con un intercambio de 6 meses en Brasil.</li><li><b>Inglés:</b> intermedio, tres niveles cursados en la UNLPam.</li></ul>
     </div>
    </div>
    <div class="blk">
@@ -167,6 +167,7 @@ footer{border-top:1px solid var(--line);font-size:13px;color:var(--mut)}
      <li><b>Capacitador activo y perfil humano.</b> Como principal responsable de que la producción salga en tiempo y forma, mantengo una relación constante con los operarios. La capacitación continua se da sobre todo con el personal más nuevo; quienes tienen 3 años o más en la empresa ya están adaptados y no suelen presentar mayores inconvenientes. Hoy tengo a cargo un equipo de 6 personas.</li>
     </ol>
    </div>
+   <div class="ref"><h2>Referencia</h2><p><b>Nicolás Velasco</b> · Metalúrgica Velasco - Gerente sector CNC · <span style="white-space:nowrap">2302-615180</span></p></div>
    </div>
     </div>
   </div>
